@@ -1,6 +1,6 @@
 {
   "app": {
-    "bundleName": "com.hmosdemos.symkeybuilder",
+    "bundleName": "com.hmosdemos.wearable.how_to_generate_symmetric_keys",
     "vendor": "hmosdemos",
     "versionCode": 1000000,
     "versionName": "1.0.0",
